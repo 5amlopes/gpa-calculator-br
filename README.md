@@ -10,7 +10,7 @@ A python script that converts Brazilian school grades (0-10) into GPA (0-4.0).
 ---
 ## How to use
 1. Place your grades data file (e.g. `notas_alunos.csv`) in the same directory.
-2. Install the necessary libary
+2. Install the necessary library
 
 ```bash
 pip install pandas
